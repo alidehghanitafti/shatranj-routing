@@ -1,0 +1,55 @@
+[
+  {
+    "remarks": "QUIC (UDP 443) - مسدود، تا مرورگر روی TCP بماند",
+    "outboundTag": "block",
+    "port": "443",
+    "network": "udp"
+  },
+  {
+    "remarks": "تورنت - مستقیم",
+    "outboundTag": "direct",
+    "protocol": [
+      "bittorrent"
+    ]
+  },
+  {
+    "remarks": "DNS برای دامنه‌های ایرانی - مستقیم",
+    "outboundTag": "direct",
+    "ip": [
+      "8.8.8.8"
+    ]
+  },
+  {
+    "remarks": "شبکه محلی - مستقیم",
+    "outboundTag": "direct",
+    "ip": [
+      "geoip:private"
+    ]
+  },
+  {
+    "remarks": "دامنه‌های محلی - مستقیم",
+    "outboundTag": "direct",
+    "domain": [
+      "geosite:private"
+    ]
+  },
+  {
+    "remarks": "دامنه‌های ایران - مستقیم",
+    "outboundTag": "direct",
+    "domain": [
+      "geosite:ir"
+    ]
+  },
+  {
+    "remarks": "آی‌پی‌های ایران - مستقیم",
+    "outboundTag": "direct",
+    "ip": [
+      "geoip:ir"
+    ]
+  },
+  {
+    "remarks": "بقیه سایت‌ها - VPN",
+    "outboundTag": "proxy",
+    "port": "0-65535"
+  }
+]

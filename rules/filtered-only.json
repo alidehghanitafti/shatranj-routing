@@ -1,0 +1,146 @@
+[
+  {
+    "remarks": "QUIC (UDP 443) - مسدود، تا مرورگر روی TCP بماند",
+    "outboundTag": "block",
+    "port": "443",
+    "network": "udp"
+  },
+  {
+    "remarks": "تورنت - مستقیم",
+    "outboundTag": "direct",
+    "protocol": [
+      "bittorrent"
+    ]
+  },
+  {
+    "remarks": "DNS برای دامنه‌های ایرانی - مستقیم",
+    "outboundTag": "direct",
+    "ip": [
+      "8.8.8.8"
+    ]
+  },
+  {
+    "remarks": "DNS عمومی خارجی - VPN",
+    "outboundTag": "proxy",
+    "ip": [
+      "1.1.1.1",
+      "1.0.0.1",
+      "2606:4700:4700::1111",
+      "2606:4700:4700::1001",
+      "8.8.4.4",
+      "9.9.9.9",
+      "9.9.9.10",
+      "149.112.112.112",
+      "149.112.112.10",
+      "2620:fe::9",
+      "2620:fe::10",
+      "208.67.222.222",
+      "208.67.220.220",
+      "94.140.14.14",
+      "94.140.15.15"
+    ]
+  },
+  {
+    "remarks": "DNS-over-HTTPS خارجی - VPN",
+    "outboundTag": "proxy",
+    "domain": [
+      "domain:cloudflare-dns.com",
+      "domain:one.one.one.one",
+      "domain:dns.google",
+      "domain:quad9.net",
+      "domain:adguard-dns.com",
+      "domain:opendns.com"
+    ]
+  },
+  {
+    "remarks": "شبکه محلی - مستقیم",
+    "outboundTag": "direct",
+    "ip": [
+      "geoip:private"
+    ]
+  },
+  {
+    "remarks": "دامنه‌های محلی - مستقیم",
+    "outboundTag": "direct",
+    "domain": [
+      "geosite:private"
+    ]
+  },
+  {
+    "remarks": "دامنه‌های ایران - مستقیم",
+    "outboundTag": "direct",
+    "domain": [
+      "geosite:ir"
+    ]
+  },
+  {
+    "remarks": "آی‌پی‌های ایران - مستقیم",
+    "outboundTag": "direct",
+    "ip": [
+      "geoip:ir"
+    ]
+  },
+  {
+    "remarks": "سایت‌های تحریمی و فیلترشده - VPN",
+    "outboundTag": "proxy",
+    "domain": [
+      "geosite:sanctioned",
+      "geosite:category-social-media-!cn",
+      "geosite:category-ai-!cn",
+      "geosite:category-anticensorship",
+      "geosite:category-vpnservices",
+      "geosite:category-proxy-tunnels",
+      "geosite:category-news-ir",
+      "geosite:google",
+      "geosite:youtube",
+      "geosite:telegram",
+      "geosite:twitter",
+      "geosite:x",
+      "geosite:facebook",
+      "geosite:instagram",
+      "geosite:whatsapp",
+      "geosite:threads",
+      "geosite:tiktok",
+      "geosite:openai",
+      "geosite:anthropic",
+      "geosite:github",
+      "geosite:gitlab",
+      "geosite:docker",
+      "geosite:jetbrains",
+      "geosite:discord",
+      "geosite:reddit",
+      "geosite:linkedin",
+      "geosite:pinterest",
+      "geosite:tumblr",
+      "geosite:quora",
+      "geosite:medium",
+      "geosite:signal",
+      "geosite:clubhouse",
+      "geosite:spotify",
+      "geosite:soundcloud",
+      "geosite:netflix",
+      "geosite:twitch",
+      "geosite:vimeo",
+      "geosite:imdb",
+      "geosite:wikimedia",
+      "geosite:archive",
+      "geosite:bbc",
+      "geosite:dw"
+    ]
+  },
+  {
+    "remarks": "آی‌پی سرویس‌های فیلترشده (مثل تلگرام دسکتاپ) - VPN",
+    "outboundTag": "proxy",
+    "ip": [
+      "geoip:telegram",
+      "geoip:twitter",
+      "geoip:facebook",
+      "geoip:openai"
+    ]
+  },
+  {
+    "remarks": "بقیه سایت‌ها - مستقیم",
+    "outboundTag": "direct",
+    "port": "0-65535"
+  }
+]
